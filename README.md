@@ -1,5 +1,7 @@
 # sichuan-mahjong-rl —— 四川麻将强化学习（Suphx 特征 + PPO2）
 
+[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.sichuan-mahjong-rl&left_text=Visitors&logo=github)](#访客统计)
+
 > 四川麻将（定缺 / 换三张 / 无吃牌 / 27 张牌）的强化学习智能体。
 > 沿用上饶麻将版本（`mahjong-rl-trainer`）的框架与模型代码，把规则层换成四川玩法、特征编码改为 `card_preprocess_suphx_sc`。
 
@@ -188,3 +190,14 @@ tensorboard --logdir sbln_learning/training_files/train_with_raw/tensorboardLog
 ## License
 
 本仓库包含 [Apache License 2.0](LICENSE) 许可证文件。
+
+## 访客统计
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/visitor-stats/visitor-trend-dark.svg">
+  <img alt="访客趋势折线图：GitHub 官方流量统计的每日页面浏览量与独立访客数" src="docs/assets/visitor-stats/visitor-trend-light.svg" width="860">
+</picture>
+
+折线图数据来自 GitHub 官方 Traffic API：蓝线是每日页面浏览量（PV），橙线是每日独立访客数（UV，按日去重）。GitHub 只保留最近 14 天明细，[GitHub Actions 工作流](.github/workflows/visitor-stats.yml)每天把最新数据合并进[仓库内历史记录](docs/assets/visitor-stats/history.json)，再绘制成最近 30 天的趋势图（不足 30 天时展示已有全部天数）。
+
+顶部访客徽章由第三方按图片加载次数计数，与这里的 GitHub 官方流量口径不同，两者数值会有差异；徽章与图表都只与仓库页面有关。
